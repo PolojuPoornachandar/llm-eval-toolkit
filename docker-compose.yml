@@ -1,0 +1,9 @@
+services:
+  evalforge:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./results:/app/results
+      - ./benchmarks:/app/benchmarks
+      - ./examples:/app/examples

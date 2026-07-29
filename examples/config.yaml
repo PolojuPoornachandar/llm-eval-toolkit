@@ -1,0 +1,21 @@
+eval_name: "Sample Evaluation"
+dataset_path: "benchmarks/sample_benchmark.jsonl"
+
+metrics:
+  - bleu
+  - rouge
+  - semantic
+  - faithfulness
+  - context_relevancy
+  - answer_relevancy
+  - judge
+
+judge:
+  provider: "groq"          # or "openai"
+  model: "llama-3.3-70b-versatile"  # or "gpt-4o-mini"
+  dimensions:
+    - accuracy
+    - clarity
+    - completeness
+
+max_workers: 4

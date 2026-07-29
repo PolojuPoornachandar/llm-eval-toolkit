@@ -1,0 +1,13 @@
+# A config that needs no API keys - useful for a first offline run.
+eval_name: "Offline Sample Evaluation"
+dataset_path: "benchmarks/sample_benchmark.jsonl"
+
+metrics:
+  - bleu
+  - rouge
+  - semantic
+  - faithfulness
+  - context_relevancy
+  - answer_relevancy
+
+max_workers: 4
